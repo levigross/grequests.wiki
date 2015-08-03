@@ -1,0 +1,1 @@
+Please see [GoDocs](https://godoc.org/github.com/levigross/grequests) for a list of basic examples
